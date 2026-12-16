@@ -37,11 +37,6 @@ mark only what you could actually see. Do not describe content you did not
 view. An answer that says "I could not access the video" is more useful to me
 than a confident description of a video you never watched.
 
-One note before you apply the rubric. Our instructor has confirmed that not
-every team member is required to appear in the video for this project. Please
-do not deduct marks under "Do all team members participate in the video?" on
-that basis. Mark everything else in that category normally.
-
 Grading rubric — four categories, 25 points each, 100 total:
 
 1. Content and Presentation (25 points)
