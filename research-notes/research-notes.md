@@ -40,7 +40,7 @@ Completing an assignment successfully with AI assistance does not necessarily me
 
 ## 5. Research Evidence
 
-The OECD Digital Education Outlook 2026 discusses a mathematics experiment involving approximately 1,000 high school students in Türkiye.
+The OECD Digital Education Outlook 2026 discusses a mathematics experiment conducted in 2023 involving approximately 1,000 high school students in Türkiye.
 
 The experiment compared traditional learning methods, a general-purpose AI chatbot and an educational AI chatbot designed to support learning.
 
@@ -50,10 +50,12 @@ This suggests that the way students use AI can influence whether it supports or 
 
 ### Verified Research Statistics
 
-According to UNESCO's September 2026 survey of academics:
+According to UNESCO's September 2026 survey of academics in its Chairs network:
 
 - 93% believed students were using generative AI to produce assignments.
 - 63% perceived a decline in students' cognitive abilities.
+- Fewer than 1% supported banning AI outright.
+- Only 2% supported unrestricted AI use.
 
 The OECD Digital Education Outlook 2026 also reported the following results from the mathematics experiment in Türkiye:
 

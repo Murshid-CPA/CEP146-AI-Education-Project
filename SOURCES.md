@@ -24,7 +24,7 @@ AI in Education — Helping Students Learn or Making Them Dependent?
 
 **Organization:** Organisation for Economic Co-operation and Development (OECD)
 
-**Title:** OECD Digital Education Outlook 2026
+**Title:** OECD Digital Education Outlook 2026: Exploring Effective Uses of Generative AI in Education
 
 **Year:** 2026
 
