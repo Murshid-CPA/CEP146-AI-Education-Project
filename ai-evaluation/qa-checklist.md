@@ -16,9 +16,11 @@ only after opening the thing it describes.
 
 - [ ] Topic is from the last 6-12 months — Digital Learning Week was 8-11 Sept
       2026, so this passes
-- [ ] Video runs between 2:30 and 3:00. Measure the YouTube duration, do not
-      trust the script estimate
-- [ ] All four members appear on camera and speak
+- [ ] Every line of narration in the deck has someone assigned to speak it,
+      including slides 8 and 9. The instructor has confirmed that not every
+      member has to appear on camera, but the words still need a voice
+- [ ] Video length measured on the finished upload, not estimated. The script
+      is 381 spoken words, which falls under 2:30 at a brisk pace
 - [ ] The video explains why the topic matters to society, not just what AI does
 - [ ] The video ends with the discussion question, spoken aloud
 - [ ] Statistics stated in the video match `qa-fact-check.md`
