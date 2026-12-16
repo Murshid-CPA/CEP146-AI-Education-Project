@@ -74,3 +74,17 @@ public video link is not available by **11:00am on December 16**, there is not
 enough time to run two AI evaluations, compare them and write A1-A5 before the
 4:00pm deadline. That deadline belongs to Member 3's work, but it is Member 4's
 marks that are lost if it slips.
+
+## Peer engagement - done, needs linking from the README
+
+The submission requirements list a reply to another group's discussion
+question as its own deliverable. That is done:
+
+- Replied to **cedrickutluk/CEP146-AI-Current-Event**, Discussion #26,
+  "Discussion question - AI use and independent understanding", on 15 December.
+  https://github.com/cedrickutluk/CEP146-AI-Current-Event/discussions/26
+
+Because that reply lives in another group's repository, an instructor reading
+only our repo will not find it. **This link needs to go in our README.md** so
+the deliverable is visible from our own submission. Owner: Member 3, who is
+completing the README.
