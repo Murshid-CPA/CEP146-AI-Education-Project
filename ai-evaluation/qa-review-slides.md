@@ -78,3 +78,16 @@ The deck was committed straight to `main` rather than through a branch and
 pull request. The rubric asks that branches and pull requests be used, and the
 project already satisfies that through PR #2 and PR #4, so this does not cost
 anything. Worth keeping to branches for the remaining changes.
+
+## Update, 22:10 — video participation
+
+The instructor has confirmed that not every team member needs to appear in the
+video. That removes the risk under "Do all team members participate in the
+video?" and the AI evaluation prompts now say so, otherwise a model marking
+strictly to the written rubric would deduct for it.
+
+One thing it does not remove: the deck still assigns narration to all four
+speakers, and slides 8 and 9 carry the closing argument and the discussion
+question itself. Whoever records needs those lines covered by someone. Confirm
+who is speaking slides 8 and 9 before the recording session rather than during
+it.
