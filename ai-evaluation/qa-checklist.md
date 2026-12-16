@@ -16,9 +16,9 @@ only after opening the thing it describes.
 
 - [ ] Topic is from the last 6-12 months — Digital Learning Week was 8-11 Sept
       2026, so this passes
-- [ ] Every line of narration in the deck has someone assigned to speak it,
-      including slides 8 and 9. The instructor has confirmed that not every
-      member has to appear on camera, but the words still need a voice
+- [ ] All four members appear and speak. All four are recording, and the deck
+      assigns narration to each of them, so this should hold - confirm it does
+      in the finished cut
 - [ ] Video length measured on the finished upload, not estimated. The script
       is 381 spoken words, which falls under 2:30 at a brisk pace
 - [ ] The video explains why the topic matters to society, not just what AI does
