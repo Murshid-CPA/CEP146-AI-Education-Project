@@ -79,15 +79,19 @@ pull request. The rubric asks that branches and pull requests be used, and the
 project already satisfies that through PR #2 and PR #4, so this does not cost
 anything. Worth keeping to branches for the remaining changes.
 
-## Update, 22:10 — video participation
+## Update, 16 December 00:40 - video participation settled
 
-The instructor has confirmed that not every team member needs to appear in the
-video. That removes the risk under "Do all team members participate in the
-video?" and the AI evaluation prompts now say so, otherwise a model marking
-strictly to the written rubric would deduct for it.
+All four members are recording, so the deck stands exactly as written and the
+narration assignments on slides 8 and 9 do not change. The earlier note in this
+file about reassigning them is withdrawn.
 
-One thing it does not remove: the deck still assigns narration to all four
-speakers, and slides 8 and 9 carry the closing argument and the discussion
-question itself. Whoever records needs those lines covered by someone. Confirm
-who is speaking slides 8 and 9 before the recording session rather than during
-it.
+The instructor has separately confirmed that not every member is strictly
+required to appear, but since all four are speaking anyway, nothing in the AI
+evaluation prompts needs to mention it. Those prompts have been cleaned up.
+
+The timing finding is the one that still matters. 381 spoken words is about
+2:38 at a normal pace and roughly 2:23 if the speakers are brisk, which is
+below the 2:30 minimum. Four speakers handing off will add a little, but the
+margin is thin either way. Pause at each handover, hold the discussion question
+on screen for about three seconds before the closing line, and measure the
+exported file before uploading.
